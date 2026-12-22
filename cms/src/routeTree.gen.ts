@@ -9,91 +9,81 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as PrivacyRouteImport } from './routes/privacy'
-import { Route as webRouteRouteImport } from './routes/(web)/route'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as AuthSignInRouteImport } from './routes/auth/sign-in'
-import { Route as ApiinternalRouteRouteImport } from './routes/api/(internal)/route'
+import { Route as webRouteRouteImport } from './routes/(web)/route'
+import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as webDashboardRouteRouteImport } from './routes/(web)/dashboard/route'
-import { Route as webUsersIndexRouteImport } from './routes/(web)/users/index'
-import { Route as webSubmissionsIndexRouteImport } from './routes/(web)/submissions/index'
-import { Route as webStudyMaterialsIndexRouteImport } from './routes/(web)/study-materials/index'
-import { Route as webSchoolsIndexRouteImport } from './routes/(web)/schools/index'
-import { Route as webQuizIndexRouteImport } from './routes/(web)/quiz/index'
-import { Route as webQuestionsIndexRouteImport } from './routes/(web)/questions/index'
-import { Route as webPreviewIndexRouteImport } from './routes/(web)/preview/index'
-import { Route as webLeaderboardIndexRouteImport } from './routes/(web)/leaderboard/index'
-import { Route as webExportIndexRouteImport } from './routes/(web)/export/index'
-import { Route as webChaptersIndexRouteImport } from './routes/(web)/chapters/index'
+import { Route as ApiinternalRouteRouteImport } from './routes/api/(internal)/route'
+import { Route as AuthSignInRouteImport } from './routes/auth/sign-in'
 import { Route as webAchievementsIndexRouteImport } from './routes/(web)/achievements/index'
-import { Route as ApipublicHealthRouteImport } from './routes/api/(public)/health'
-import { Route as ApiinternalSessionsRouteImport } from './routes/api/(internal)/sessions'
-import { Route as ApiinternalQuestionsRouteImport } from './routes/api/(internal)/questions'
-import { Route as ApiinternalPretestRouteImport } from './routes/api/(internal)/pretest'
-import { Route as ApiinternalLeaderboardRouteImport } from './routes/api/(internal)/leaderboard'
-import { Route as ApiinternalAchievementsRouteImport } from './routes/api/(internal)/achievements'
-import { Route as webUsersIdRouteImport } from './routes/(web)/users/$id'
-import { Route as webStudyMaterialsAddRouteImport } from './routes/(web)/study-materials/add'
-import { Route as webStudyMaterialsIdRouteImport } from './routes/(web)/study-materials/$id'
-import { Route as webSettingsDatabaseRouteImport } from './routes/(web)/settings/database'
-import { Route as webSchoolsAddRouteImport } from './routes/(web)/schools/add'
-import { Route as webQuizAddRouteImport } from './routes/(web)/quiz/add'
-import { Route as webQuizIdRouteImport } from './routes/(web)/quiz/$id'
-import { Route as webQuestionsAddRouteImport } from './routes/(web)/questions/add'
-import { Route as webPreviewPretestRouteImport } from './routes/(web)/preview/pretest'
-import { Route as webChaptersAddRouteImport } from './routes/(web)/chapters/add'
-import { Route as webChaptersIdRouteImport } from './routes/(web)/chapters/$id'
-import { Route as webAchievementsAddRouteImport } from './routes/(web)/achievements/add'
 import { Route as webAchievementsIdRouteImport } from './routes/(web)/achievements/$id'
-import { Route as ApiinternalSchoolsIndexRouteImport } from './routes/api/(internal)/schools/index'
-import { Route as ApiinternalChaptersIndexRouteImport } from './routes/api/(internal)/chapters/index'
-import { Route as ApipublicAuthSplatRouteImport } from './routes/api/(public)/auth/$'
-import { Route as ApiinternalUsersProfileRouteImport } from './routes/api/(internal)/users/profile'
-import { Route as ApiinternalUsersAvatarRouteImport } from './routes/api/(internal)/users/avatar'
-import { Route as ApiinternalQuizVerifyRouteImport } from './routes/api/(internal)/quiz/verify'
-import { Route as ApiinternalQuizMaterialsRouteImport } from './routes/api/(internal)/quiz/materials'
-import { Route as ApiinternalQuizIdRouteImport } from './routes/api/(internal)/quiz/$id'
-import { Route as ApiinternalPretestVerifyRouteImport } from './routes/api/(internal)/pretest/verify'
-import { Route as ApiinternalPretestStatusRouteImport } from './routes/api/(internal)/pretest/status'
-import { Route as ApiinternalMaterialsBulkGetRouteImport } from './routes/api/(internal)/materials/bulk-get'
-import { Route as ApiinternalMaterialsIdRouteImport } from './routes/api/(internal)/materials/$id'
-import { Route as ApiinternalChaptersIdRouteImport } from './routes/api/(internal)/chapters/$id'
-import { Route as ApiinternalAuthRegisterRouteImport } from './routes/api/(internal)/auth/register'
-import { Route as ApiinternalAuthRefreshRouteImport } from './routes/api/(internal)/auth/refresh'
-import { Route as ApiinternalAuthLoginRouteImport } from './routes/api/(internal)/auth/login'
-import { Route as ApiinternalActivityRecentRouteImport } from './routes/api/(internal)/activity/recent'
-import { Route as webStudyMaterialsEditIdRouteImport } from './routes/(web)/study-materials/edit.$id'
-import { Route as webSchoolsEditIdRouteImport } from './routes/(web)/schools/edit.$id'
-import { Route as webQuizEditIdRouteImport } from './routes/(web)/quiz/edit.$id'
-import { Route as webQuestionsEditIdRouteImport } from './routes/(web)/questions/edit.$id'
-import { Route as webPreviewStudyMaterialIdRouteImport } from './routes/(web)/preview/study-material.$id'
-import { Route as webPreviewQuizQuizIdRouteImport } from './routes/(web)/preview/quiz.$quizId'
-import { Route as webChaptersEditIdRouteImport } from './routes/(web)/chapters/edit.$id'
+import { Route as webAchievementsAddRouteImport } from './routes/(web)/achievements/add'
+import { Route as webChaptersIndexRouteImport } from './routes/(web)/chapters/index'
+import { Route as webChaptersIdRouteImport } from './routes/(web)/chapters/$id'
+import { Route as webChaptersAddRouteImport } from './routes/(web)/chapters/add'
+import { Route as webExportIndexRouteImport } from './routes/(web)/export/index'
+import { Route as webLeaderboardIndexRouteImport } from './routes/(web)/leaderboard/index'
+import { Route as webPreviewIndexRouteImport } from './routes/(web)/preview/index'
+import { Route as webPreviewPretestRouteImport } from './routes/(web)/preview/pretest'
+import { Route as webQuestionsIndexRouteImport } from './routes/(web)/questions/index'
+import { Route as webQuestionsAddRouteImport } from './routes/(web)/questions/add'
+import { Route as webQuizIndexRouteImport } from './routes/(web)/quiz/index'
+import { Route as webQuizIdRouteImport } from './routes/(web)/quiz/$id'
+import { Route as webQuizAddRouteImport } from './routes/(web)/quiz/add'
+import { Route as webSchoolsIndexRouteImport } from './routes/(web)/schools/index'
+import { Route as webSchoolsAddRouteImport } from './routes/(web)/schools/add'
+import { Route as webSettingsDatabaseRouteImport } from './routes/(web)/settings/database'
+import { Route as webStudyMaterialsIndexRouteImport } from './routes/(web)/study-materials/index'
+import { Route as webStudyMaterialsIdRouteImport } from './routes/(web)/study-materials/$id'
+import { Route as webStudyMaterialsAddRouteImport } from './routes/(web)/study-materials/add'
+import { Route as webSubmissionsIndexRouteImport } from './routes/(web)/submissions/index'
+import { Route as webUsersIndexRouteImport } from './routes/(web)/users/index'
+import { Route as webUsersIdRouteImport } from './routes/(web)/users/$id'
+import { Route as ApiinternalAchievementsRouteImport } from './routes/api/(internal)/achievements'
+import { Route as ApiinternalLeaderboardRouteImport } from './routes/api/(internal)/leaderboard'
+import { Route as ApiinternalPretestRouteImport } from './routes/api/(internal)/pretest'
+import { Route as ApiinternalQuestionsRouteImport } from './routes/api/(internal)/questions'
+import { Route as ApiinternalSessionsRouteImport } from './routes/api/(internal)/sessions'
+import { Route as ApipublicHealthRouteImport } from './routes/api/(public)/health'
 import { Route as webAchievementsEditIdRouteImport } from './routes/(web)/achievements/edit.$id'
+import { Route as webChaptersEditIdRouteImport } from './routes/(web)/chapters/edit.$id'
+import { Route as webPreviewQuizQuizIdRouteImport } from './routes/(web)/preview/quiz.$quizId'
+import { Route as webPreviewStudyMaterialIdRouteImport } from './routes/(web)/preview/study-material.$id'
+import { Route as webQuestionsEditIdRouteImport } from './routes/(web)/questions/edit.$id'
+import { Route as webQuizEditIdRouteImport } from './routes/(web)/quiz/edit.$id'
+import { Route as webSchoolsEditIdRouteImport } from './routes/(web)/schools/edit.$id'
+import { Route as webStudyMaterialsEditIdRouteImport } from './routes/(web)/study-materials/edit.$id'
+import { Route as ApiinternalActivityRecentRouteImport } from './routes/api/(internal)/activity/recent'
+import { Route as ApiinternalAuthLoginRouteImport } from './routes/api/(internal)/auth/login'
+import { Route as ApiinternalAuthRefreshRouteImport } from './routes/api/(internal)/auth/refresh'
+import { Route as ApiinternalAuthRegisterRouteImport } from './routes/api/(internal)/auth/register'
+import { Route as ApiinternalChaptersIndexRouteImport } from './routes/api/(internal)/chapters/index'
+import { Route as ApiinternalChaptersIdRouteImport } from './routes/api/(internal)/chapters/$id'
+import { Route as ApiinternalMaterialsIdRouteImport } from './routes/api/(internal)/materials/$id'
+import { Route as ApiinternalMaterialsBulkGetRouteImport } from './routes/api/(internal)/materials/bulk-get'
+import { Route as ApiinternalPretestStatusRouteImport } from './routes/api/(internal)/pretest/status'
+import { Route as ApiinternalPretestVerifyRouteImport } from './routes/api/(internal)/pretest/verify'
+import { Route as ApiinternalQuizIdRouteImport } from './routes/api/(internal)/quiz/$id'
+import { Route as ApiinternalQuizMaterialsRouteImport } from './routes/api/(internal)/quiz/materials'
+import { Route as ApiinternalQuizVerifyRouteImport } from './routes/api/(internal)/quiz/verify'
+import { Route as ApiinternalSchoolsIndexRouteImport } from './routes/api/(internal)/schools/index'
+import { Route as ApiinternalUsersAvatarRouteImport } from './routes/api/(internal)/users/avatar'
+import { Route as ApiinternalUsersProfileRouteImport } from './routes/api/(internal)/users/profile'
+import { Route as ApipublicAuthSplatRouteImport } from './routes/api/(public)/auth/$'
 import { Route as ApiinternalTtsTypeIdRouteImport } from './routes/api/(internal)/tts/$type/$id'
 
-const PrivacyRoute = PrivacyRouteImport.update({
-  id: '/privacy',
-  path: '/privacy',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const webRouteRoute = webRouteRouteImport.update({
   id: '/(web)',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AuthSignInRoute = AuthSignInRouteImport.update({
-  id: '/auth/sign-in',
-  path: '/auth/sign-in',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiinternalRouteRoute = ApiinternalRouteRouteImport.update({
-  id: '/api/(internal)',
-  path: '/api',
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
   getParentRoute: () => rootRouteImport,
 } as any)
 const webDashboardRouteRoute = webDashboardRouteRouteImport.update({
@@ -101,149 +91,19 @@ const webDashboardRouteRoute = webDashboardRouteRouteImport.update({
   path: '/dashboard',
   getParentRoute: () => webRouteRoute,
 } as any)
-const webUsersIndexRoute = webUsersIndexRouteImport.update({
-  id: '/users/',
-  path: '/users/',
-  getParentRoute: () => webRouteRoute,
+const ApiinternalRouteRoute = ApiinternalRouteRouteImport.update({
+  id: '/api/(internal)',
+  path: '/api',
+  getParentRoute: () => rootRouteImport,
 } as any)
-const webSubmissionsIndexRoute = webSubmissionsIndexRouteImport.update({
-  id: '/submissions/',
-  path: '/submissions/',
-  getParentRoute: () => webRouteRoute,
-} as any)
-const webStudyMaterialsIndexRoute = webStudyMaterialsIndexRouteImport.update({
-  id: '/study-materials/',
-  path: '/study-materials/',
-  getParentRoute: () => webRouteRoute,
-} as any)
-const webSchoolsIndexRoute = webSchoolsIndexRouteImport.update({
-  id: '/schools/',
-  path: '/schools/',
-  getParentRoute: () => webRouteRoute,
-} as any)
-const webQuizIndexRoute = webQuizIndexRouteImport.update({
-  id: '/quiz/',
-  path: '/quiz/',
-  getParentRoute: () => webRouteRoute,
-} as any)
-const webQuestionsIndexRoute = webQuestionsIndexRouteImport.update({
-  id: '/questions/',
-  path: '/questions/',
-  getParentRoute: () => webRouteRoute,
-} as any)
-const webPreviewIndexRoute = webPreviewIndexRouteImport.update({
-  id: '/preview/',
-  path: '/preview/',
-  getParentRoute: () => webRouteRoute,
-} as any)
-const webLeaderboardIndexRoute = webLeaderboardIndexRouteImport.update({
-  id: '/leaderboard/',
-  path: '/leaderboard/',
-  getParentRoute: () => webRouteRoute,
-} as any)
-const webExportIndexRoute = webExportIndexRouteImport.update({
-  id: '/export/',
-  path: '/export/',
-  getParentRoute: () => webRouteRoute,
-} as any)
-const webChaptersIndexRoute = webChaptersIndexRouteImport.update({
-  id: '/chapters/',
-  path: '/chapters/',
-  getParentRoute: () => webRouteRoute,
+const AuthSignInRoute = AuthSignInRouteImport.update({
+  id: '/auth/sign-in',
+  path: '/auth/sign-in',
+  getParentRoute: () => rootRouteImport,
 } as any)
 const webAchievementsIndexRoute = webAchievementsIndexRouteImport.update({
   id: '/achievements/',
   path: '/achievements/',
-  getParentRoute: () => webRouteRoute,
-} as any)
-const ApipublicHealthRoute = ApipublicHealthRouteImport.update({
-  id: '/api/(public)/health',
-  path: '/api/health',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiinternalSessionsRoute = ApiinternalSessionsRouteImport.update({
-  id: '/sessions',
-  path: '/sessions',
-  getParentRoute: () => ApiinternalRouteRoute,
-} as any)
-const ApiinternalQuestionsRoute = ApiinternalQuestionsRouteImport.update({
-  id: '/questions',
-  path: '/questions',
-  getParentRoute: () => ApiinternalRouteRoute,
-} as any)
-const ApiinternalPretestRoute = ApiinternalPretestRouteImport.update({
-  id: '/pretest',
-  path: '/pretest',
-  getParentRoute: () => ApiinternalRouteRoute,
-} as any)
-const ApiinternalLeaderboardRoute = ApiinternalLeaderboardRouteImport.update({
-  id: '/leaderboard',
-  path: '/leaderboard',
-  getParentRoute: () => ApiinternalRouteRoute,
-} as any)
-const ApiinternalAchievementsRoute = ApiinternalAchievementsRouteImport.update({
-  id: '/achievements',
-  path: '/achievements',
-  getParentRoute: () => ApiinternalRouteRoute,
-} as any)
-const webUsersIdRoute = webUsersIdRouteImport.update({
-  id: '/users/$id',
-  path: '/users/$id',
-  getParentRoute: () => webRouteRoute,
-} as any)
-const webStudyMaterialsAddRoute = webStudyMaterialsAddRouteImport.update({
-  id: '/study-materials/add',
-  path: '/study-materials/add',
-  getParentRoute: () => webRouteRoute,
-} as any)
-const webStudyMaterialsIdRoute = webStudyMaterialsIdRouteImport.update({
-  id: '/study-materials/$id',
-  path: '/study-materials/$id',
-  getParentRoute: () => webRouteRoute,
-} as any)
-const webSettingsDatabaseRoute = webSettingsDatabaseRouteImport.update({
-  id: '/settings/database',
-  path: '/settings/database',
-  getParentRoute: () => webRouteRoute,
-} as any)
-const webSchoolsAddRoute = webSchoolsAddRouteImport.update({
-  id: '/schools/add',
-  path: '/schools/add',
-  getParentRoute: () => webRouteRoute,
-} as any)
-const webQuizAddRoute = webQuizAddRouteImport.update({
-  id: '/quiz/add',
-  path: '/quiz/add',
-  getParentRoute: () => webRouteRoute,
-} as any)
-const webQuizIdRoute = webQuizIdRouteImport.update({
-  id: '/quiz/$id',
-  path: '/quiz/$id',
-  getParentRoute: () => webRouteRoute,
-} as any)
-const webQuestionsAddRoute = webQuestionsAddRouteImport.update({
-  id: '/questions/add',
-  path: '/questions/add',
-  getParentRoute: () => webRouteRoute,
-} as any)
-const webPreviewPretestRoute = webPreviewPretestRouteImport.update({
-  id: '/preview/pretest',
-  path: '/preview/pretest',
-  getParentRoute: () => webRouteRoute,
-} as any)
-const webChaptersAddRoute = webChaptersAddRouteImport.update({
-  id: '/chapters/add',
-  path: '/chapters/add',
-  getParentRoute: () => webRouteRoute,
-} as any)
-const webChaptersIdRoute = webChaptersIdRouteImport.update({
-  id: '/chapters/$id',
-  path: '/chapters/$id',
-  getParentRoute: () => webRouteRoute,
-} as any)
-const webAchievementsAddRoute = webAchievementsAddRouteImport.update({
-  id: '/achievements/add',
-  path: '/achievements/add',
   getParentRoute: () => webRouteRoute,
 } as any)
 const webAchievementsIdRoute = webAchievementsIdRouteImport.update({
@@ -251,115 +111,159 @@ const webAchievementsIdRoute = webAchievementsIdRouteImport.update({
   path: '/achievements/$id',
   getParentRoute: () => webRouteRoute,
 } as any)
-const ApiinternalSchoolsIndexRoute = ApiinternalSchoolsIndexRouteImport.update({
-  id: '/schools/',
-  path: '/schools/',
-  getParentRoute: () => ApiinternalRouteRoute,
+const webAchievementsAddRoute = webAchievementsAddRouteImport.update({
+  id: '/achievements/add',
+  path: '/achievements/add',
+  getParentRoute: () => webRouteRoute,
 } as any)
-const ApiinternalChaptersIndexRoute =
-  ApiinternalChaptersIndexRouteImport.update({
-    id: '/chapters/',
-    path: '/chapters/',
-    getParentRoute: () => ApiinternalRouteRoute,
-  } as any)
-const ApipublicAuthSplatRoute = ApipublicAuthSplatRouteImport.update({
-  id: '/api/(public)/auth/$',
-  path: '/api/auth/$',
-  getParentRoute: () => rootRouteImport,
+const webChaptersIndexRoute = webChaptersIndexRouteImport.update({
+  id: '/chapters/',
+  path: '/chapters/',
+  getParentRoute: () => webRouteRoute,
 } as any)
-const ApiinternalUsersProfileRoute = ApiinternalUsersProfileRouteImport.update({
-  id: '/users/profile',
-  path: '/users/profile',
-  getParentRoute: () => ApiinternalRouteRoute,
-} as any)
-const ApiinternalUsersAvatarRoute = ApiinternalUsersAvatarRouteImport.update({
-  id: '/users/avatar',
-  path: '/users/avatar',
-  getParentRoute: () => ApiinternalRouteRoute,
-} as any)
-const ApiinternalQuizVerifyRoute = ApiinternalQuizVerifyRouteImport.update({
-  id: '/quiz/verify',
-  path: '/quiz/verify',
-  getParentRoute: () => ApiinternalRouteRoute,
-} as any)
-const ApiinternalQuizMaterialsRoute =
-  ApiinternalQuizMaterialsRouteImport.update({
-    id: '/quiz/materials',
-    path: '/quiz/materials',
-    getParentRoute: () => ApiinternalRouteRoute,
-  } as any)
-const ApiinternalQuizIdRoute = ApiinternalQuizIdRouteImport.update({
-  id: '/quiz/$id',
-  path: '/quiz/$id',
-  getParentRoute: () => ApiinternalRouteRoute,
-} as any)
-const ApiinternalPretestVerifyRoute =
-  ApiinternalPretestVerifyRouteImport.update({
-    id: '/verify',
-    path: '/verify',
-    getParentRoute: () => ApiinternalPretestRoute,
-  } as any)
-const ApiinternalPretestStatusRoute =
-  ApiinternalPretestStatusRouteImport.update({
-    id: '/status',
-    path: '/status',
-    getParentRoute: () => ApiinternalPretestRoute,
-  } as any)
-const ApiinternalMaterialsBulkGetRoute =
-  ApiinternalMaterialsBulkGetRouteImport.update({
-    id: '/materials/bulk-get',
-    path: '/materials/bulk-get',
-    getParentRoute: () => ApiinternalRouteRoute,
-  } as any)
-const ApiinternalMaterialsIdRoute = ApiinternalMaterialsIdRouteImport.update({
-  id: '/materials/$id',
-  path: '/materials/$id',
-  getParentRoute: () => ApiinternalRouteRoute,
-} as any)
-const ApiinternalChaptersIdRoute = ApiinternalChaptersIdRouteImport.update({
+const webChaptersIdRoute = webChaptersIdRouteImport.update({
   id: '/chapters/$id',
   path: '/chapters/$id',
-  getParentRoute: () => ApiinternalRouteRoute,
-} as any)
-const ApiinternalAuthRegisterRoute = ApiinternalAuthRegisterRouteImport.update({
-  id: '/auth/register',
-  path: '/auth/register',
-  getParentRoute: () => ApiinternalRouteRoute,
-} as any)
-const ApiinternalAuthRefreshRoute = ApiinternalAuthRefreshRouteImport.update({
-  id: '/auth/refresh',
-  path: '/auth/refresh',
-  getParentRoute: () => ApiinternalRouteRoute,
-} as any)
-const ApiinternalAuthLoginRoute = ApiinternalAuthLoginRouteImport.update({
-  id: '/auth/login',
-  path: '/auth/login',
-  getParentRoute: () => ApiinternalRouteRoute,
-} as any)
-const ApiinternalActivityRecentRoute =
-  ApiinternalActivityRecentRouteImport.update({
-    id: '/activity/recent',
-    path: '/activity/recent',
-    getParentRoute: () => ApiinternalRouteRoute,
-  } as any)
-const webStudyMaterialsEditIdRoute = webStudyMaterialsEditIdRouteImport.update({
-  id: '/study-materials/edit/$id',
-  path: '/study-materials/edit/$id',
   getParentRoute: () => webRouteRoute,
 } as any)
-const webSchoolsEditIdRoute = webSchoolsEditIdRouteImport.update({
-  id: '/schools/edit/$id',
-  path: '/schools/edit/$id',
+const webChaptersAddRoute = webChaptersAddRouteImport.update({
+  id: '/chapters/add',
+  path: '/chapters/add',
   getParentRoute: () => webRouteRoute,
 } as any)
-const webQuizEditIdRoute = webQuizEditIdRouteImport.update({
-  id: '/quiz/edit/$id',
-  path: '/quiz/edit/$id',
+const webExportIndexRoute = webExportIndexRouteImport.update({
+  id: '/export/',
+  path: '/export/',
   getParentRoute: () => webRouteRoute,
 } as any)
-const webQuestionsEditIdRoute = webQuestionsEditIdRouteImport.update({
-  id: '/questions/edit/$id',
-  path: '/questions/edit/$id',
+const webLeaderboardIndexRoute = webLeaderboardIndexRouteImport.update({
+  id: '/leaderboard/',
+  path: '/leaderboard/',
+  getParentRoute: () => webRouteRoute,
+} as any)
+const webPreviewIndexRoute = webPreviewIndexRouteImport.update({
+  id: '/preview/',
+  path: '/preview/',
+  getParentRoute: () => webRouteRoute,
+} as any)
+const webPreviewPretestRoute = webPreviewPretestRouteImport.update({
+  id: '/preview/pretest',
+  path: '/preview/pretest',
+  getParentRoute: () => webRouteRoute,
+} as any)
+const webQuestionsIndexRoute = webQuestionsIndexRouteImport.update({
+  id: '/questions/',
+  path: '/questions/',
+  getParentRoute: () => webRouteRoute,
+} as any)
+const webQuestionsAddRoute = webQuestionsAddRouteImport.update({
+  id: '/questions/add',
+  path: '/questions/add',
+  getParentRoute: () => webRouteRoute,
+} as any)
+const webQuizIndexRoute = webQuizIndexRouteImport.update({
+  id: '/quiz/',
+  path: '/quiz/',
+  getParentRoute: () => webRouteRoute,
+} as any)
+const webQuizIdRoute = webQuizIdRouteImport.update({
+  id: '/quiz/$id',
+  path: '/quiz/$id',
+  getParentRoute: () => webRouteRoute,
+} as any)
+const webQuizAddRoute = webQuizAddRouteImport.update({
+  id: '/quiz/add',
+  path: '/quiz/add',
+  getParentRoute: () => webRouteRoute,
+} as any)
+const webSchoolsIndexRoute = webSchoolsIndexRouteImport.update({
+  id: '/schools/',
+  path: '/schools/',
+  getParentRoute: () => webRouteRoute,
+} as any)
+const webSchoolsAddRoute = webSchoolsAddRouteImport.update({
+  id: '/schools/add',
+  path: '/schools/add',
+  getParentRoute: () => webRouteRoute,
+} as any)
+const webSettingsDatabaseRoute = webSettingsDatabaseRouteImport.update({
+  id: '/settings/database',
+  path: '/settings/database',
+  getParentRoute: () => webRouteRoute,
+} as any)
+const webStudyMaterialsIndexRoute = webStudyMaterialsIndexRouteImport.update({
+  id: '/study-materials/',
+  path: '/study-materials/',
+  getParentRoute: () => webRouteRoute,
+} as any)
+const webStudyMaterialsIdRoute = webStudyMaterialsIdRouteImport.update({
+  id: '/study-materials/$id',
+  path: '/study-materials/$id',
+  getParentRoute: () => webRouteRoute,
+} as any)
+const webStudyMaterialsAddRoute = webStudyMaterialsAddRouteImport.update({
+  id: '/study-materials/add',
+  path: '/study-materials/add',
+  getParentRoute: () => webRouteRoute,
+} as any)
+const webSubmissionsIndexRoute = webSubmissionsIndexRouteImport.update({
+  id: '/submissions/',
+  path: '/submissions/',
+  getParentRoute: () => webRouteRoute,
+} as any)
+const webUsersIndexRoute = webUsersIndexRouteImport.update({
+  id: '/users/',
+  path: '/users/',
+  getParentRoute: () => webRouteRoute,
+} as any)
+const webUsersIdRoute = webUsersIdRouteImport.update({
+  id: '/users/$id',
+  path: '/users/$id',
+  getParentRoute: () => webRouteRoute,
+} as any)
+const ApiinternalAchievementsRoute = ApiinternalAchievementsRouteImport.update({
+  id: '/achievements',
+  path: '/achievements',
+  getParentRoute: () => ApiinternalRouteRoute,
+} as any)
+const ApiinternalLeaderboardRoute = ApiinternalLeaderboardRouteImport.update({
+  id: '/leaderboard',
+  path: '/leaderboard',
+  getParentRoute: () => ApiinternalRouteRoute,
+} as any)
+const ApiinternalPretestRoute = ApiinternalPretestRouteImport.update({
+  id: '/pretest',
+  path: '/pretest',
+  getParentRoute: () => ApiinternalRouteRoute,
+} as any)
+const ApiinternalQuestionsRoute = ApiinternalQuestionsRouteImport.update({
+  id: '/questions',
+  path: '/questions',
+  getParentRoute: () => ApiinternalRouteRoute,
+} as any)
+const ApiinternalSessionsRoute = ApiinternalSessionsRouteImport.update({
+  id: '/sessions',
+  path: '/sessions',
+  getParentRoute: () => ApiinternalRouteRoute,
+} as any)
+const ApipublicHealthRoute = ApipublicHealthRouteImport.update({
+  id: '/api/(public)/health',
+  path: '/api/health',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const webAchievementsEditIdRoute = webAchievementsEditIdRouteImport.update({
+  id: '/achievements/edit/$id',
+  path: '/achievements/edit/$id',
+  getParentRoute: () => webRouteRoute,
+} as any)
+const webChaptersEditIdRoute = webChaptersEditIdRouteImport.update({
+  id: '/chapters/edit/$id',
+  path: '/chapters/edit/$id',
+  getParentRoute: () => webRouteRoute,
+} as any)
+const webPreviewQuizQuizIdRoute = webPreviewQuizQuizIdRouteImport.update({
+  id: '/preview/quiz/$quizId',
+  path: '/preview/quiz/$quizId',
   getParentRoute: () => webRouteRoute,
 } as any)
 const webPreviewStudyMaterialIdRoute =
@@ -368,20 +272,116 @@ const webPreviewStudyMaterialIdRoute =
     path: '/preview/study-material/$id',
     getParentRoute: () => webRouteRoute,
   } as any)
-const webPreviewQuizQuizIdRoute = webPreviewQuizQuizIdRouteImport.update({
-  id: '/preview/quiz/$quizId',
-  path: '/preview/quiz/$quizId',
+const webQuestionsEditIdRoute = webQuestionsEditIdRouteImport.update({
+  id: '/questions/edit/$id',
+  path: '/questions/edit/$id',
   getParentRoute: () => webRouteRoute,
 } as any)
-const webChaptersEditIdRoute = webChaptersEditIdRouteImport.update({
-  id: '/chapters/edit/$id',
-  path: '/chapters/edit/$id',
+const webQuizEditIdRoute = webQuizEditIdRouteImport.update({
+  id: '/quiz/edit/$id',
+  path: '/quiz/edit/$id',
   getParentRoute: () => webRouteRoute,
 } as any)
-const webAchievementsEditIdRoute = webAchievementsEditIdRouteImport.update({
-  id: '/achievements/edit/$id',
-  path: '/achievements/edit/$id',
+const webSchoolsEditIdRoute = webSchoolsEditIdRouteImport.update({
+  id: '/schools/edit/$id',
+  path: '/schools/edit/$id',
   getParentRoute: () => webRouteRoute,
+} as any)
+const webStudyMaterialsEditIdRoute = webStudyMaterialsEditIdRouteImport.update({
+  id: '/study-materials/edit/$id',
+  path: '/study-materials/edit/$id',
+  getParentRoute: () => webRouteRoute,
+} as any)
+const ApiinternalActivityRecentRoute =
+  ApiinternalActivityRecentRouteImport.update({
+    id: '/activity/recent',
+    path: '/activity/recent',
+    getParentRoute: () => ApiinternalRouteRoute,
+  } as any)
+const ApiinternalAuthLoginRoute = ApiinternalAuthLoginRouteImport.update({
+  id: '/auth/login',
+  path: '/auth/login',
+  getParentRoute: () => ApiinternalRouteRoute,
+} as any)
+const ApiinternalAuthRefreshRoute = ApiinternalAuthRefreshRouteImport.update({
+  id: '/auth/refresh',
+  path: '/auth/refresh',
+  getParentRoute: () => ApiinternalRouteRoute,
+} as any)
+const ApiinternalAuthRegisterRoute = ApiinternalAuthRegisterRouteImport.update({
+  id: '/auth/register',
+  path: '/auth/register',
+  getParentRoute: () => ApiinternalRouteRoute,
+} as any)
+const ApiinternalChaptersIndexRoute =
+  ApiinternalChaptersIndexRouteImport.update({
+    id: '/chapters/',
+    path: '/chapters/',
+    getParentRoute: () => ApiinternalRouteRoute,
+  } as any)
+const ApiinternalChaptersIdRoute = ApiinternalChaptersIdRouteImport.update({
+  id: '/chapters/$id',
+  path: '/chapters/$id',
+  getParentRoute: () => ApiinternalRouteRoute,
+} as any)
+const ApiinternalMaterialsIdRoute = ApiinternalMaterialsIdRouteImport.update({
+  id: '/materials/$id',
+  path: '/materials/$id',
+  getParentRoute: () => ApiinternalRouteRoute,
+} as any)
+const ApiinternalMaterialsBulkGetRoute =
+  ApiinternalMaterialsBulkGetRouteImport.update({
+    id: '/materials/bulk-get',
+    path: '/materials/bulk-get',
+    getParentRoute: () => ApiinternalRouteRoute,
+  } as any)
+const ApiinternalPretestStatusRoute =
+  ApiinternalPretestStatusRouteImport.update({
+    id: '/status',
+    path: '/status',
+    getParentRoute: () => ApiinternalPretestRoute,
+  } as any)
+const ApiinternalPretestVerifyRoute =
+  ApiinternalPretestVerifyRouteImport.update({
+    id: '/verify',
+    path: '/verify',
+    getParentRoute: () => ApiinternalPretestRoute,
+  } as any)
+const ApiinternalQuizIdRoute = ApiinternalQuizIdRouteImport.update({
+  id: '/quiz/$id',
+  path: '/quiz/$id',
+  getParentRoute: () => ApiinternalRouteRoute,
+} as any)
+const ApiinternalQuizMaterialsRoute =
+  ApiinternalQuizMaterialsRouteImport.update({
+    id: '/quiz/materials',
+    path: '/quiz/materials',
+    getParentRoute: () => ApiinternalRouteRoute,
+  } as any)
+const ApiinternalQuizVerifyRoute = ApiinternalQuizVerifyRouteImport.update({
+  id: '/quiz/verify',
+  path: '/quiz/verify',
+  getParentRoute: () => ApiinternalRouteRoute,
+} as any)
+const ApiinternalSchoolsIndexRoute = ApiinternalSchoolsIndexRouteImport.update({
+  id: '/schools/',
+  path: '/schools/',
+  getParentRoute: () => ApiinternalRouteRoute,
+} as any)
+const ApiinternalUsersAvatarRoute = ApiinternalUsersAvatarRouteImport.update({
+  id: '/users/avatar',
+  path: '/users/avatar',
+  getParentRoute: () => ApiinternalRouteRoute,
+} as any)
+const ApiinternalUsersProfileRoute = ApiinternalUsersProfileRouteImport.update({
+  id: '/users/profile',
+  path: '/users/profile',
+  getParentRoute: () => ApiinternalRouteRoute,
+} as any)
+const ApipublicAuthSplatRoute = ApipublicAuthSplatRouteImport.update({
+  id: '/api/(public)/auth/$',
+  path: '/api/auth/$',
+  getParentRoute: () => rootRouteImport,
 } as any)
 const ApiinternalTtsTypeIdRoute = ApiinternalTtsTypeIdRouteImport.update({
   id: '/tts/$type/$id',
@@ -414,17 +414,17 @@ export interface FileRoutesByFullPath {
   '/api/questions': typeof ApiinternalQuestionsRoute
   '/api/sessions': typeof ApiinternalSessionsRoute
   '/api/health': typeof ApipublicHealthRoute
-  '/achievements': typeof webAchievementsIndexRoute
-  '/chapters': typeof webChaptersIndexRoute
-  '/export': typeof webExportIndexRoute
-  '/leaderboard': typeof webLeaderboardIndexRoute
-  '/preview': typeof webPreviewIndexRoute
-  '/questions': typeof webQuestionsIndexRoute
-  '/quiz': typeof webQuizIndexRoute
-  '/schools': typeof webSchoolsIndexRoute
-  '/study-materials': typeof webStudyMaterialsIndexRoute
-  '/submissions': typeof webSubmissionsIndexRoute
-  '/users': typeof webUsersIndexRoute
+  '/achievements/': typeof webAchievementsIndexRoute
+  '/chapters/': typeof webChaptersIndexRoute
+  '/export/': typeof webExportIndexRoute
+  '/leaderboard/': typeof webLeaderboardIndexRoute
+  '/preview/': typeof webPreviewIndexRoute
+  '/questions/': typeof webQuestionsIndexRoute
+  '/quiz/': typeof webQuizIndexRoute
+  '/schools/': typeof webSchoolsIndexRoute
+  '/study-materials/': typeof webStudyMaterialsIndexRoute
+  '/submissions/': typeof webSubmissionsIndexRoute
+  '/users/': typeof webUsersIndexRoute
   '/achievements/edit/$id': typeof webAchievementsEditIdRoute
   '/chapters/edit/$id': typeof webChaptersEditIdRoute
   '/preview/quiz/$quizId': typeof webPreviewQuizQuizIdRoute
@@ -448,8 +448,8 @@ export interface FileRoutesByFullPath {
   '/api/users/avatar': typeof ApiinternalUsersAvatarRoute
   '/api/users/profile': typeof ApiinternalUsersProfileRoute
   '/api/auth/$': typeof ApipublicAuthSplatRoute
-  '/api/chapters': typeof ApiinternalChaptersIndexRoute
-  '/api/schools': typeof ApiinternalSchoolsIndexRoute
+  '/api/chapters/': typeof ApiinternalChaptersIndexRoute
+  '/api/schools/': typeof ApiinternalSchoolsIndexRoute
   '/api/tts/$type/$id': typeof ApiinternalTtsTypeIdRoute
 }
 export interface FileRoutesByTo {
@@ -607,17 +607,17 @@ export interface FileRouteTypes {
     | '/api/questions'
     | '/api/sessions'
     | '/api/health'
-    | '/achievements'
-    | '/chapters'
-    | '/export'
-    | '/leaderboard'
-    | '/preview'
-    | '/questions'
-    | '/quiz'
-    | '/schools'
-    | '/study-materials'
-    | '/submissions'
-    | '/users'
+    | '/achievements/'
+    | '/chapters/'
+    | '/export/'
+    | '/leaderboard/'
+    | '/preview/'
+    | '/questions/'
+    | '/quiz/'
+    | '/schools/'
+    | '/study-materials/'
+    | '/submissions/'
+    | '/users/'
     | '/achievements/edit/$id'
     | '/chapters/edit/$id'
     | '/preview/quiz/$quizId'
@@ -641,8 +641,8 @@ export interface FileRouteTypes {
     | '/api/users/avatar'
     | '/api/users/profile'
     | '/api/auth/$'
-    | '/api/chapters'
-    | '/api/schools'
+    | '/api/chapters/'
+    | '/api/schools/'
     | '/api/tts/$type/$id'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -785,11 +785,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/privacy': {
-      id: '/privacy'
-      path: '/privacy'
-      fullPath: '/privacy'
-      preLoaderRoute: typeof PrivacyRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/(web)': {
@@ -799,25 +799,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof webRouteRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/auth/sign-in': {
-      id: '/auth/sign-in'
-      path: '/auth/sign-in'
-      fullPath: '/auth/sign-in'
-      preLoaderRoute: typeof AuthSignInRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/(internal)': {
-      id: '/api/(internal)'
-      path: '/api'
-      fullPath: '/api'
-      preLoaderRoute: typeof ApiinternalRouteRouteImport
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/(web)/dashboard': {
@@ -827,207 +813,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof webDashboardRouteRouteImport
       parentRoute: typeof webRouteRoute
     }
-    '/(web)/users/': {
-      id: '/(web)/users/'
-      path: '/users'
-      fullPath: '/users'
-      preLoaderRoute: typeof webUsersIndexRouteImport
-      parentRoute: typeof webRouteRoute
+    '/api/(internal)': {
+      id: '/api/(internal)'
+      path: '/api'
+      fullPath: '/api'
+      preLoaderRoute: typeof ApiinternalRouteRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/(web)/submissions/': {
-      id: '/(web)/submissions/'
-      path: '/submissions'
-      fullPath: '/submissions'
-      preLoaderRoute: typeof webSubmissionsIndexRouteImport
-      parentRoute: typeof webRouteRoute
-    }
-    '/(web)/study-materials/': {
-      id: '/(web)/study-materials/'
-      path: '/study-materials'
-      fullPath: '/study-materials'
-      preLoaderRoute: typeof webStudyMaterialsIndexRouteImport
-      parentRoute: typeof webRouteRoute
-    }
-    '/(web)/schools/': {
-      id: '/(web)/schools/'
-      path: '/schools'
-      fullPath: '/schools'
-      preLoaderRoute: typeof webSchoolsIndexRouteImport
-      parentRoute: typeof webRouteRoute
-    }
-    '/(web)/quiz/': {
-      id: '/(web)/quiz/'
-      path: '/quiz'
-      fullPath: '/quiz'
-      preLoaderRoute: typeof webQuizIndexRouteImport
-      parentRoute: typeof webRouteRoute
-    }
-    '/(web)/questions/': {
-      id: '/(web)/questions/'
-      path: '/questions'
-      fullPath: '/questions'
-      preLoaderRoute: typeof webQuestionsIndexRouteImport
-      parentRoute: typeof webRouteRoute
-    }
-    '/(web)/preview/': {
-      id: '/(web)/preview/'
-      path: '/preview'
-      fullPath: '/preview'
-      preLoaderRoute: typeof webPreviewIndexRouteImport
-      parentRoute: typeof webRouteRoute
-    }
-    '/(web)/leaderboard/': {
-      id: '/(web)/leaderboard/'
-      path: '/leaderboard'
-      fullPath: '/leaderboard'
-      preLoaderRoute: typeof webLeaderboardIndexRouteImport
-      parentRoute: typeof webRouteRoute
-    }
-    '/(web)/export/': {
-      id: '/(web)/export/'
-      path: '/export'
-      fullPath: '/export'
-      preLoaderRoute: typeof webExportIndexRouteImport
-      parentRoute: typeof webRouteRoute
-    }
-    '/(web)/chapters/': {
-      id: '/(web)/chapters/'
-      path: '/chapters'
-      fullPath: '/chapters'
-      preLoaderRoute: typeof webChaptersIndexRouteImport
-      parentRoute: typeof webRouteRoute
+    '/auth/sign-in': {
+      id: '/auth/sign-in'
+      path: '/auth/sign-in'
+      fullPath: '/auth/sign-in'
+      preLoaderRoute: typeof AuthSignInRouteImport
+      parentRoute: typeof rootRouteImport
     }
     '/(web)/achievements/': {
       id: '/(web)/achievements/'
       path: '/achievements'
-      fullPath: '/achievements'
+      fullPath: '/achievements/'
       preLoaderRoute: typeof webAchievementsIndexRouteImport
-      parentRoute: typeof webRouteRoute
-    }
-    '/api/(public)/health': {
-      id: '/api/(public)/health'
-      path: '/api/health'
-      fullPath: '/api/health'
-      preLoaderRoute: typeof ApipublicHealthRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/(internal)/sessions': {
-      id: '/api/(internal)/sessions'
-      path: '/sessions'
-      fullPath: '/api/sessions'
-      preLoaderRoute: typeof ApiinternalSessionsRouteImport
-      parentRoute: typeof ApiinternalRouteRoute
-    }
-    '/api/(internal)/questions': {
-      id: '/api/(internal)/questions'
-      path: '/questions'
-      fullPath: '/api/questions'
-      preLoaderRoute: typeof ApiinternalQuestionsRouteImport
-      parentRoute: typeof ApiinternalRouteRoute
-    }
-    '/api/(internal)/pretest': {
-      id: '/api/(internal)/pretest'
-      path: '/pretest'
-      fullPath: '/api/pretest'
-      preLoaderRoute: typeof ApiinternalPretestRouteImport
-      parentRoute: typeof ApiinternalRouteRoute
-    }
-    '/api/(internal)/leaderboard': {
-      id: '/api/(internal)/leaderboard'
-      path: '/leaderboard'
-      fullPath: '/api/leaderboard'
-      preLoaderRoute: typeof ApiinternalLeaderboardRouteImport
-      parentRoute: typeof ApiinternalRouteRoute
-    }
-    '/api/(internal)/achievements': {
-      id: '/api/(internal)/achievements'
-      path: '/achievements'
-      fullPath: '/api/achievements'
-      preLoaderRoute: typeof ApiinternalAchievementsRouteImport
-      parentRoute: typeof ApiinternalRouteRoute
-    }
-    '/(web)/users/$id': {
-      id: '/(web)/users/$id'
-      path: '/users/$id'
-      fullPath: '/users/$id'
-      preLoaderRoute: typeof webUsersIdRouteImport
-      parentRoute: typeof webRouteRoute
-    }
-    '/(web)/study-materials/add': {
-      id: '/(web)/study-materials/add'
-      path: '/study-materials/add'
-      fullPath: '/study-materials/add'
-      preLoaderRoute: typeof webStudyMaterialsAddRouteImport
-      parentRoute: typeof webRouteRoute
-    }
-    '/(web)/study-materials/$id': {
-      id: '/(web)/study-materials/$id'
-      path: '/study-materials/$id'
-      fullPath: '/study-materials/$id'
-      preLoaderRoute: typeof webStudyMaterialsIdRouteImport
-      parentRoute: typeof webRouteRoute
-    }
-    '/(web)/settings/database': {
-      id: '/(web)/settings/database'
-      path: '/settings/database'
-      fullPath: '/settings/database'
-      preLoaderRoute: typeof webSettingsDatabaseRouteImport
-      parentRoute: typeof webRouteRoute
-    }
-    '/(web)/schools/add': {
-      id: '/(web)/schools/add'
-      path: '/schools/add'
-      fullPath: '/schools/add'
-      preLoaderRoute: typeof webSchoolsAddRouteImport
-      parentRoute: typeof webRouteRoute
-    }
-    '/(web)/quiz/add': {
-      id: '/(web)/quiz/add'
-      path: '/quiz/add'
-      fullPath: '/quiz/add'
-      preLoaderRoute: typeof webQuizAddRouteImport
-      parentRoute: typeof webRouteRoute
-    }
-    '/(web)/quiz/$id': {
-      id: '/(web)/quiz/$id'
-      path: '/quiz/$id'
-      fullPath: '/quiz/$id'
-      preLoaderRoute: typeof webQuizIdRouteImport
-      parentRoute: typeof webRouteRoute
-    }
-    '/(web)/questions/add': {
-      id: '/(web)/questions/add'
-      path: '/questions/add'
-      fullPath: '/questions/add'
-      preLoaderRoute: typeof webQuestionsAddRouteImport
-      parentRoute: typeof webRouteRoute
-    }
-    '/(web)/preview/pretest': {
-      id: '/(web)/preview/pretest'
-      path: '/preview/pretest'
-      fullPath: '/preview/pretest'
-      preLoaderRoute: typeof webPreviewPretestRouteImport
-      parentRoute: typeof webRouteRoute
-    }
-    '/(web)/chapters/add': {
-      id: '/(web)/chapters/add'
-      path: '/chapters/add'
-      fullPath: '/chapters/add'
-      preLoaderRoute: typeof webChaptersAddRouteImport
-      parentRoute: typeof webRouteRoute
-    }
-    '/(web)/chapters/$id': {
-      id: '/(web)/chapters/$id'
-      path: '/chapters/$id'
-      fullPath: '/chapters/$id'
-      preLoaderRoute: typeof webChaptersIdRouteImport
-      parentRoute: typeof webRouteRoute
-    }
-    '/(web)/achievements/add': {
-      id: '/(web)/achievements/add'
-      path: '/achievements/add'
-      fullPath: '/achievements/add'
-      preLoaderRoute: typeof webAchievementsAddRouteImport
       parentRoute: typeof webRouteRoute
     }
     '/(web)/achievements/$id': {
@@ -1037,165 +841,207 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof webAchievementsIdRouteImport
       parentRoute: typeof webRouteRoute
     }
-    '/api/(internal)/schools/': {
-      id: '/api/(internal)/schools/'
-      path: '/schools'
-      fullPath: '/api/schools'
-      preLoaderRoute: typeof ApiinternalSchoolsIndexRouteImport
-      parentRoute: typeof ApiinternalRouteRoute
+    '/(web)/achievements/add': {
+      id: '/(web)/achievements/add'
+      path: '/achievements/add'
+      fullPath: '/achievements/add'
+      preLoaderRoute: typeof webAchievementsAddRouteImport
+      parentRoute: typeof webRouteRoute
     }
-    '/api/(internal)/chapters/': {
-      id: '/api/(internal)/chapters/'
+    '/(web)/chapters/': {
+      id: '/(web)/chapters/'
       path: '/chapters'
-      fullPath: '/api/chapters'
-      preLoaderRoute: typeof ApiinternalChaptersIndexRouteImport
+      fullPath: '/chapters/'
+      preLoaderRoute: typeof webChaptersIndexRouteImport
+      parentRoute: typeof webRouteRoute
+    }
+    '/(web)/chapters/$id': {
+      id: '/(web)/chapters/$id'
+      path: '/chapters/$id'
+      fullPath: '/chapters/$id'
+      preLoaderRoute: typeof webChaptersIdRouteImport
+      parentRoute: typeof webRouteRoute
+    }
+    '/(web)/chapters/add': {
+      id: '/(web)/chapters/add'
+      path: '/chapters/add'
+      fullPath: '/chapters/add'
+      preLoaderRoute: typeof webChaptersAddRouteImport
+      parentRoute: typeof webRouteRoute
+    }
+    '/(web)/export/': {
+      id: '/(web)/export/'
+      path: '/export'
+      fullPath: '/export/'
+      preLoaderRoute: typeof webExportIndexRouteImport
+      parentRoute: typeof webRouteRoute
+    }
+    '/(web)/leaderboard/': {
+      id: '/(web)/leaderboard/'
+      path: '/leaderboard'
+      fullPath: '/leaderboard/'
+      preLoaderRoute: typeof webLeaderboardIndexRouteImport
+      parentRoute: typeof webRouteRoute
+    }
+    '/(web)/preview/': {
+      id: '/(web)/preview/'
+      path: '/preview'
+      fullPath: '/preview/'
+      preLoaderRoute: typeof webPreviewIndexRouteImport
+      parentRoute: typeof webRouteRoute
+    }
+    '/(web)/preview/pretest': {
+      id: '/(web)/preview/pretest'
+      path: '/preview/pretest'
+      fullPath: '/preview/pretest'
+      preLoaderRoute: typeof webPreviewPretestRouteImport
+      parentRoute: typeof webRouteRoute
+    }
+    '/(web)/questions/': {
+      id: '/(web)/questions/'
+      path: '/questions'
+      fullPath: '/questions/'
+      preLoaderRoute: typeof webQuestionsIndexRouteImport
+      parentRoute: typeof webRouteRoute
+    }
+    '/(web)/questions/add': {
+      id: '/(web)/questions/add'
+      path: '/questions/add'
+      fullPath: '/questions/add'
+      preLoaderRoute: typeof webQuestionsAddRouteImport
+      parentRoute: typeof webRouteRoute
+    }
+    '/(web)/quiz/': {
+      id: '/(web)/quiz/'
+      path: '/quiz'
+      fullPath: '/quiz/'
+      preLoaderRoute: typeof webQuizIndexRouteImport
+      parentRoute: typeof webRouteRoute
+    }
+    '/(web)/quiz/$id': {
+      id: '/(web)/quiz/$id'
+      path: '/quiz/$id'
+      fullPath: '/quiz/$id'
+      preLoaderRoute: typeof webQuizIdRouteImport
+      parentRoute: typeof webRouteRoute
+    }
+    '/(web)/quiz/add': {
+      id: '/(web)/quiz/add'
+      path: '/quiz/add'
+      fullPath: '/quiz/add'
+      preLoaderRoute: typeof webQuizAddRouteImport
+      parentRoute: typeof webRouteRoute
+    }
+    '/(web)/schools/': {
+      id: '/(web)/schools/'
+      path: '/schools'
+      fullPath: '/schools/'
+      preLoaderRoute: typeof webSchoolsIndexRouteImport
+      parentRoute: typeof webRouteRoute
+    }
+    '/(web)/schools/add': {
+      id: '/(web)/schools/add'
+      path: '/schools/add'
+      fullPath: '/schools/add'
+      preLoaderRoute: typeof webSchoolsAddRouteImport
+      parentRoute: typeof webRouteRoute
+    }
+    '/(web)/settings/database': {
+      id: '/(web)/settings/database'
+      path: '/settings/database'
+      fullPath: '/settings/database'
+      preLoaderRoute: typeof webSettingsDatabaseRouteImport
+      parentRoute: typeof webRouteRoute
+    }
+    '/(web)/study-materials/': {
+      id: '/(web)/study-materials/'
+      path: '/study-materials'
+      fullPath: '/study-materials/'
+      preLoaderRoute: typeof webStudyMaterialsIndexRouteImport
+      parentRoute: typeof webRouteRoute
+    }
+    '/(web)/study-materials/$id': {
+      id: '/(web)/study-materials/$id'
+      path: '/study-materials/$id'
+      fullPath: '/study-materials/$id'
+      preLoaderRoute: typeof webStudyMaterialsIdRouteImport
+      parentRoute: typeof webRouteRoute
+    }
+    '/(web)/study-materials/add': {
+      id: '/(web)/study-materials/add'
+      path: '/study-materials/add'
+      fullPath: '/study-materials/add'
+      preLoaderRoute: typeof webStudyMaterialsAddRouteImport
+      parentRoute: typeof webRouteRoute
+    }
+    '/(web)/submissions/': {
+      id: '/(web)/submissions/'
+      path: '/submissions'
+      fullPath: '/submissions/'
+      preLoaderRoute: typeof webSubmissionsIndexRouteImport
+      parentRoute: typeof webRouteRoute
+    }
+    '/(web)/users/': {
+      id: '/(web)/users/'
+      path: '/users'
+      fullPath: '/users/'
+      preLoaderRoute: typeof webUsersIndexRouteImport
+      parentRoute: typeof webRouteRoute
+    }
+    '/(web)/users/$id': {
+      id: '/(web)/users/$id'
+      path: '/users/$id'
+      fullPath: '/users/$id'
+      preLoaderRoute: typeof webUsersIdRouteImport
+      parentRoute: typeof webRouteRoute
+    }
+    '/api/(internal)/achievements': {
+      id: '/api/(internal)/achievements'
+      path: '/achievements'
+      fullPath: '/api/achievements'
+      preLoaderRoute: typeof ApiinternalAchievementsRouteImport
       parentRoute: typeof ApiinternalRouteRoute
     }
-    '/api/(public)/auth/$': {
-      id: '/api/(public)/auth/$'
-      path: '/api/auth/$'
-      fullPath: '/api/auth/$'
-      preLoaderRoute: typeof ApipublicAuthSplatRouteImport
+    '/api/(internal)/leaderboard': {
+      id: '/api/(internal)/leaderboard'
+      path: '/leaderboard'
+      fullPath: '/api/leaderboard'
+      preLoaderRoute: typeof ApiinternalLeaderboardRouteImport
+      parentRoute: typeof ApiinternalRouteRoute
+    }
+    '/api/(internal)/pretest': {
+      id: '/api/(internal)/pretest'
+      path: '/pretest'
+      fullPath: '/api/pretest'
+      preLoaderRoute: typeof ApiinternalPretestRouteImport
+      parentRoute: typeof ApiinternalRouteRoute
+    }
+    '/api/(internal)/questions': {
+      id: '/api/(internal)/questions'
+      path: '/questions'
+      fullPath: '/api/questions'
+      preLoaderRoute: typeof ApiinternalQuestionsRouteImport
+      parentRoute: typeof ApiinternalRouteRoute
+    }
+    '/api/(internal)/sessions': {
+      id: '/api/(internal)/sessions'
+      path: '/sessions'
+      fullPath: '/api/sessions'
+      preLoaderRoute: typeof ApiinternalSessionsRouteImport
+      parentRoute: typeof ApiinternalRouteRoute
+    }
+    '/api/(public)/health': {
+      id: '/api/(public)/health'
+      path: '/api/health'
+      fullPath: '/api/health'
+      preLoaderRoute: typeof ApipublicHealthRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/(internal)/users/profile': {
-      id: '/api/(internal)/users/profile'
-      path: '/users/profile'
-      fullPath: '/api/users/profile'
-      preLoaderRoute: typeof ApiinternalUsersProfileRouteImport
-      parentRoute: typeof ApiinternalRouteRoute
-    }
-    '/api/(internal)/users/avatar': {
-      id: '/api/(internal)/users/avatar'
-      path: '/users/avatar'
-      fullPath: '/api/users/avatar'
-      preLoaderRoute: typeof ApiinternalUsersAvatarRouteImport
-      parentRoute: typeof ApiinternalRouteRoute
-    }
-    '/api/(internal)/quiz/verify': {
-      id: '/api/(internal)/quiz/verify'
-      path: '/quiz/verify'
-      fullPath: '/api/quiz/verify'
-      preLoaderRoute: typeof ApiinternalQuizVerifyRouteImport
-      parentRoute: typeof ApiinternalRouteRoute
-    }
-    '/api/(internal)/quiz/materials': {
-      id: '/api/(internal)/quiz/materials'
-      path: '/quiz/materials'
-      fullPath: '/api/quiz/materials'
-      preLoaderRoute: typeof ApiinternalQuizMaterialsRouteImport
-      parentRoute: typeof ApiinternalRouteRoute
-    }
-    '/api/(internal)/quiz/$id': {
-      id: '/api/(internal)/quiz/$id'
-      path: '/quiz/$id'
-      fullPath: '/api/quiz/$id'
-      preLoaderRoute: typeof ApiinternalQuizIdRouteImport
-      parentRoute: typeof ApiinternalRouteRoute
-    }
-    '/api/(internal)/pretest/verify': {
-      id: '/api/(internal)/pretest/verify'
-      path: '/verify'
-      fullPath: '/api/pretest/verify'
-      preLoaderRoute: typeof ApiinternalPretestVerifyRouteImport
-      parentRoute: typeof ApiinternalPretestRoute
-    }
-    '/api/(internal)/pretest/status': {
-      id: '/api/(internal)/pretest/status'
-      path: '/status'
-      fullPath: '/api/pretest/status'
-      preLoaderRoute: typeof ApiinternalPretestStatusRouteImport
-      parentRoute: typeof ApiinternalPretestRoute
-    }
-    '/api/(internal)/materials/bulk-get': {
-      id: '/api/(internal)/materials/bulk-get'
-      path: '/materials/bulk-get'
-      fullPath: '/api/materials/bulk-get'
-      preLoaderRoute: typeof ApiinternalMaterialsBulkGetRouteImport
-      parentRoute: typeof ApiinternalRouteRoute
-    }
-    '/api/(internal)/materials/$id': {
-      id: '/api/(internal)/materials/$id'
-      path: '/materials/$id'
-      fullPath: '/api/materials/$id'
-      preLoaderRoute: typeof ApiinternalMaterialsIdRouteImport
-      parentRoute: typeof ApiinternalRouteRoute
-    }
-    '/api/(internal)/chapters/$id': {
-      id: '/api/(internal)/chapters/$id'
-      path: '/chapters/$id'
-      fullPath: '/api/chapters/$id'
-      preLoaderRoute: typeof ApiinternalChaptersIdRouteImport
-      parentRoute: typeof ApiinternalRouteRoute
-    }
-    '/api/(internal)/auth/register': {
-      id: '/api/(internal)/auth/register'
-      path: '/auth/register'
-      fullPath: '/api/auth/register'
-      preLoaderRoute: typeof ApiinternalAuthRegisterRouteImport
-      parentRoute: typeof ApiinternalRouteRoute
-    }
-    '/api/(internal)/auth/refresh': {
-      id: '/api/(internal)/auth/refresh'
-      path: '/auth/refresh'
-      fullPath: '/api/auth/refresh'
-      preLoaderRoute: typeof ApiinternalAuthRefreshRouteImport
-      parentRoute: typeof ApiinternalRouteRoute
-    }
-    '/api/(internal)/auth/login': {
-      id: '/api/(internal)/auth/login'
-      path: '/auth/login'
-      fullPath: '/api/auth/login'
-      preLoaderRoute: typeof ApiinternalAuthLoginRouteImport
-      parentRoute: typeof ApiinternalRouteRoute
-    }
-    '/api/(internal)/activity/recent': {
-      id: '/api/(internal)/activity/recent'
-      path: '/activity/recent'
-      fullPath: '/api/activity/recent'
-      preLoaderRoute: typeof ApiinternalActivityRecentRouteImport
-      parentRoute: typeof ApiinternalRouteRoute
-    }
-    '/(web)/study-materials/edit/$id': {
-      id: '/(web)/study-materials/edit/$id'
-      path: '/study-materials/edit/$id'
-      fullPath: '/study-materials/edit/$id'
-      preLoaderRoute: typeof webStudyMaterialsEditIdRouteImport
-      parentRoute: typeof webRouteRoute
-    }
-    '/(web)/schools/edit/$id': {
-      id: '/(web)/schools/edit/$id'
-      path: '/schools/edit/$id'
-      fullPath: '/schools/edit/$id'
-      preLoaderRoute: typeof webSchoolsEditIdRouteImport
-      parentRoute: typeof webRouteRoute
-    }
-    '/(web)/quiz/edit/$id': {
-      id: '/(web)/quiz/edit/$id'
-      path: '/quiz/edit/$id'
-      fullPath: '/quiz/edit/$id'
-      preLoaderRoute: typeof webQuizEditIdRouteImport
-      parentRoute: typeof webRouteRoute
-    }
-    '/(web)/questions/edit/$id': {
-      id: '/(web)/questions/edit/$id'
-      path: '/questions/edit/$id'
-      fullPath: '/questions/edit/$id'
-      preLoaderRoute: typeof webQuestionsEditIdRouteImport
-      parentRoute: typeof webRouteRoute
-    }
-    '/(web)/preview/study-material/$id': {
-      id: '/(web)/preview/study-material/$id'
-      path: '/preview/study-material/$id'
-      fullPath: '/preview/study-material/$id'
-      preLoaderRoute: typeof webPreviewStudyMaterialIdRouteImport
-      parentRoute: typeof webRouteRoute
-    }
-    '/(web)/preview/quiz/$quizId': {
-      id: '/(web)/preview/quiz/$quizId'
-      path: '/preview/quiz/$quizId'
-      fullPath: '/preview/quiz/$quizId'
-      preLoaderRoute: typeof webPreviewQuizQuizIdRouteImport
+    '/(web)/achievements/edit/$id': {
+      id: '/(web)/achievements/edit/$id'
+      path: '/achievements/edit/$id'
+      fullPath: '/achievements/edit/$id'
+      preLoaderRoute: typeof webAchievementsEditIdRouteImport
       parentRoute: typeof webRouteRoute
     }
     '/(web)/chapters/edit/$id': {
@@ -1205,12 +1051,166 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof webChaptersEditIdRouteImport
       parentRoute: typeof webRouteRoute
     }
-    '/(web)/achievements/edit/$id': {
-      id: '/(web)/achievements/edit/$id'
-      path: '/achievements/edit/$id'
-      fullPath: '/achievements/edit/$id'
-      preLoaderRoute: typeof webAchievementsEditIdRouteImport
+    '/(web)/preview/quiz/$quizId': {
+      id: '/(web)/preview/quiz/$quizId'
+      path: '/preview/quiz/$quizId'
+      fullPath: '/preview/quiz/$quizId'
+      preLoaderRoute: typeof webPreviewQuizQuizIdRouteImport
       parentRoute: typeof webRouteRoute
+    }
+    '/(web)/preview/study-material/$id': {
+      id: '/(web)/preview/study-material/$id'
+      path: '/preview/study-material/$id'
+      fullPath: '/preview/study-material/$id'
+      preLoaderRoute: typeof webPreviewStudyMaterialIdRouteImport
+      parentRoute: typeof webRouteRoute
+    }
+    '/(web)/questions/edit/$id': {
+      id: '/(web)/questions/edit/$id'
+      path: '/questions/edit/$id'
+      fullPath: '/questions/edit/$id'
+      preLoaderRoute: typeof webQuestionsEditIdRouteImport
+      parentRoute: typeof webRouteRoute
+    }
+    '/(web)/quiz/edit/$id': {
+      id: '/(web)/quiz/edit/$id'
+      path: '/quiz/edit/$id'
+      fullPath: '/quiz/edit/$id'
+      preLoaderRoute: typeof webQuizEditIdRouteImport
+      parentRoute: typeof webRouteRoute
+    }
+    '/(web)/schools/edit/$id': {
+      id: '/(web)/schools/edit/$id'
+      path: '/schools/edit/$id'
+      fullPath: '/schools/edit/$id'
+      preLoaderRoute: typeof webSchoolsEditIdRouteImport
+      parentRoute: typeof webRouteRoute
+    }
+    '/(web)/study-materials/edit/$id': {
+      id: '/(web)/study-materials/edit/$id'
+      path: '/study-materials/edit/$id'
+      fullPath: '/study-materials/edit/$id'
+      preLoaderRoute: typeof webStudyMaterialsEditIdRouteImport
+      parentRoute: typeof webRouteRoute
+    }
+    '/api/(internal)/activity/recent': {
+      id: '/api/(internal)/activity/recent'
+      path: '/activity/recent'
+      fullPath: '/api/activity/recent'
+      preLoaderRoute: typeof ApiinternalActivityRecentRouteImport
+      parentRoute: typeof ApiinternalRouteRoute
+    }
+    '/api/(internal)/auth/login': {
+      id: '/api/(internal)/auth/login'
+      path: '/auth/login'
+      fullPath: '/api/auth/login'
+      preLoaderRoute: typeof ApiinternalAuthLoginRouteImport
+      parentRoute: typeof ApiinternalRouteRoute
+    }
+    '/api/(internal)/auth/refresh': {
+      id: '/api/(internal)/auth/refresh'
+      path: '/auth/refresh'
+      fullPath: '/api/auth/refresh'
+      preLoaderRoute: typeof ApiinternalAuthRefreshRouteImport
+      parentRoute: typeof ApiinternalRouteRoute
+    }
+    '/api/(internal)/auth/register': {
+      id: '/api/(internal)/auth/register'
+      path: '/auth/register'
+      fullPath: '/api/auth/register'
+      preLoaderRoute: typeof ApiinternalAuthRegisterRouteImport
+      parentRoute: typeof ApiinternalRouteRoute
+    }
+    '/api/(internal)/chapters/': {
+      id: '/api/(internal)/chapters/'
+      path: '/chapters'
+      fullPath: '/api/chapters/'
+      preLoaderRoute: typeof ApiinternalChaptersIndexRouteImport
+      parentRoute: typeof ApiinternalRouteRoute
+    }
+    '/api/(internal)/chapters/$id': {
+      id: '/api/(internal)/chapters/$id'
+      path: '/chapters/$id'
+      fullPath: '/api/chapters/$id'
+      preLoaderRoute: typeof ApiinternalChaptersIdRouteImport
+      parentRoute: typeof ApiinternalRouteRoute
+    }
+    '/api/(internal)/materials/$id': {
+      id: '/api/(internal)/materials/$id'
+      path: '/materials/$id'
+      fullPath: '/api/materials/$id'
+      preLoaderRoute: typeof ApiinternalMaterialsIdRouteImport
+      parentRoute: typeof ApiinternalRouteRoute
+    }
+    '/api/(internal)/materials/bulk-get': {
+      id: '/api/(internal)/materials/bulk-get'
+      path: '/materials/bulk-get'
+      fullPath: '/api/materials/bulk-get'
+      preLoaderRoute: typeof ApiinternalMaterialsBulkGetRouteImport
+      parentRoute: typeof ApiinternalRouteRoute
+    }
+    '/api/(internal)/pretest/status': {
+      id: '/api/(internal)/pretest/status'
+      path: '/status'
+      fullPath: '/api/pretest/status'
+      preLoaderRoute: typeof ApiinternalPretestStatusRouteImport
+      parentRoute: typeof ApiinternalPretestRoute
+    }
+    '/api/(internal)/pretest/verify': {
+      id: '/api/(internal)/pretest/verify'
+      path: '/verify'
+      fullPath: '/api/pretest/verify'
+      preLoaderRoute: typeof ApiinternalPretestVerifyRouteImport
+      parentRoute: typeof ApiinternalPretestRoute
+    }
+    '/api/(internal)/quiz/$id': {
+      id: '/api/(internal)/quiz/$id'
+      path: '/quiz/$id'
+      fullPath: '/api/quiz/$id'
+      preLoaderRoute: typeof ApiinternalQuizIdRouteImport
+      parentRoute: typeof ApiinternalRouteRoute
+    }
+    '/api/(internal)/quiz/materials': {
+      id: '/api/(internal)/quiz/materials'
+      path: '/quiz/materials'
+      fullPath: '/api/quiz/materials'
+      preLoaderRoute: typeof ApiinternalQuizMaterialsRouteImport
+      parentRoute: typeof ApiinternalRouteRoute
+    }
+    '/api/(internal)/quiz/verify': {
+      id: '/api/(internal)/quiz/verify'
+      path: '/quiz/verify'
+      fullPath: '/api/quiz/verify'
+      preLoaderRoute: typeof ApiinternalQuizVerifyRouteImport
+      parentRoute: typeof ApiinternalRouteRoute
+    }
+    '/api/(internal)/schools/': {
+      id: '/api/(internal)/schools/'
+      path: '/schools'
+      fullPath: '/api/schools/'
+      preLoaderRoute: typeof ApiinternalSchoolsIndexRouteImport
+      parentRoute: typeof ApiinternalRouteRoute
+    }
+    '/api/(internal)/users/avatar': {
+      id: '/api/(internal)/users/avatar'
+      path: '/users/avatar'
+      fullPath: '/api/users/avatar'
+      preLoaderRoute: typeof ApiinternalUsersAvatarRouteImport
+      parentRoute: typeof ApiinternalRouteRoute
+    }
+    '/api/(internal)/users/profile': {
+      id: '/api/(internal)/users/profile'
+      path: '/users/profile'
+      fullPath: '/api/users/profile'
+      preLoaderRoute: typeof ApiinternalUsersProfileRouteImport
+      parentRoute: typeof ApiinternalRouteRoute
+    }
+    '/api/(public)/auth/$': {
+      id: '/api/(public)/auth/$'
+      path: '/api/auth/$'
+      fullPath: '/api/auth/$'
+      preLoaderRoute: typeof ApipublicAuthSplatRouteImport
+      parentRoute: typeof rootRouteImport
     }
     '/api/(internal)/tts/$type/$id': {
       id: '/api/(internal)/tts/$type/$id'
