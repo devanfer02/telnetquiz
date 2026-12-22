@@ -1,1 +1,1 @@
-bunx lint-staged
+cd cms && bunx lint-staged

@@ -1,9 +1,15 @@
 name: Android Release
 
+# Tag mobile releases as mobile-v1.2.3. Plain v* tags no longer trigger
+# this, so a CMS release cannot publish an APK by accident.
 on:
   push:
     tags:
-      - 'v*'
+      - 'mobile-v*'
+
+defaults:
+  run:
+    working-directory: mobile
 
 jobs:
   release:
@@ -27,7 +33,7 @@ jobs:
           path: |
             ~/.gradle/caches
             ~/.gradle/wrapper
-          key: gradle-${{ runner.os }}-${{ hashFiles('**/*.gradle*', '**/gradle-wrapper.properties') }}
+          key: gradle-${{ runner.os }}-${{ hashFiles('mobile/**/*.gradle*', 'mobile/**/gradle-wrapper.properties') }}
           restore-keys: gradle-${{ runner.os }}-
 
       - name: Grant execute permission
@@ -49,7 +55,7 @@ jobs:
         uses: r0adkll/sign-android-release@v1
         id: sign_app
         with:
-          releaseDirectory: app/build/outputs/apk/release
+          releaseDirectory: mobile/app/build/outputs/apk/release
           signingKeyBase64: ${{ secrets.SIGNING_KEY }}
           alias: ${{ secrets.KEY_ALIAS }}
           keyStorePassword: ${{ secrets.KEY_STORE_PASSWORD }}
@@ -59,13 +65,16 @@ jobs:
 
       - name: Rename Release APK
         id: rename_apk
+        working-directory: .
         run: |
-          RENAMED_APK="telnetquiz-release-${{ github.ref_name }}.apk"
+          VERSION="${GITHUB_REF_NAME#mobile-}"
+          RENAMED_APK="telnetquiz-release-${VERSION}.apk"
           cp "${{ steps.sign_app.outputs.signedReleaseFile }}" "$RENAMED_APK"
           echo "renamed_apk=$RENAMED_APK" >> "$GITHUB_OUTPUT"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
 
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          name: Release ${{ github.ref_name }}
+          name: Release ${{ steps.rename_apk.outputs.version }}
           files: ${{ steps.rename_apk.outputs.renamed_apk }}
