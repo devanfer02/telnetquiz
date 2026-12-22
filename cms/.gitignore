@@ -1,0 +1,28 @@
+node_modules
+.DS_Store
+dist
+dist-ssr
+*.local
+count.txt
+.env
+.nitro
+.tanstack
+.wrangler
+.output
+.vinxi
+todos.json
+.eslintrc-auto-import*
+logs/
+.env.prod
+upload-manifest.json
+
+backups/
+telnetquiz-key.json
+
+# Skill-creator test workspaces (sandbox copies, eval outputs, etc.)
+.claude/skills/*-workspace/
+
+# Validasi-konten skill reports (regenerated each run)
+.claude/skills/validasi-konten/reports/
+
+cli/content/data/prod/images

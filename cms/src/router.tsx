@@ -1,0 +1,28 @@
+import { createRouter } from "@tanstack/react-router";
+import { setupRouterSsrQueryIntegration } from "@tanstack/react-router-ssr-query";
+import * as TanstackQuery from "./components/global/root-provider";
+import { routeTree } from "./routeTree.gen";
+
+export const getRouter = () => {
+	const rqContext = TanstackQuery.getContext();
+
+	const router = createRouter({
+		routeTree,
+		context: {
+			queryClient: rqContext.queryClient,
+			user: null,
+			session: null,
+		},
+		defaultPreload: "intent",
+		Wrap: (props: { children: React.ReactNode }) => {
+			return <TanstackQuery.Provider>{props.children}</TanstackQuery.Provider>;
+		},
+	});
+
+	setupRouterSsrQueryIntegration({
+		router,
+		queryClient: rqContext.queryClient,
+	});
+
+	return router;
+};
