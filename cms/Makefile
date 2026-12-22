@@ -10,7 +10,7 @@ TAG         ?= latest
 
 # Start both CMS and TTS API concurrently
 dev:
-	@trap 'kill 0' INT TERM; \
+	@trap 'trap - INT TERM; kill 0' INT TERM; \
 	$(MAKE) dev\:cms & \
 	$(MAKE) dev\:tts & \
 	wait
